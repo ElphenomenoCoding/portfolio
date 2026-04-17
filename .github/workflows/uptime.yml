@@ -1,0 +1,42 @@
+name: Uptime ping
+
+# Runs every 30 minutes and whenever you dispatch manually.
+# Fails (= you get an email) if the site returns anything other than 200/301/302/304.
+#
+# Configure the URL once via: repo → Settings → Secrets and variables →
+# Actions → Variables → New repository variable → name "SITE_URL",
+# value "https://your-project.vercel.app"
+#
+# Falls back to a sensible guess if SITE_URL is not set.
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    name: Ping site
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Hit the production URL
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          URL="${SITE_URL:-https://portfolio-elphenomenocoding.vercel.app}"
+          echo "Pinging $URL"
+          status=$(curl -sS -L -o /dev/null \
+                        -w "%{http_code}" \
+                        --max-time 25 \
+                        --retry 2 --retry-delay 5 --retry-connrefused \
+                        -A "github-actions-uptime/1.0" \
+                        "$URL" || echo "000")
+          echo "HTTP status: $status"
+          case "$status" in
+            200|301|302|304) echo "✅ Site is up" ;;
+            *) echo "::error::Site returned $status"; exit 1 ;;
+          esac
