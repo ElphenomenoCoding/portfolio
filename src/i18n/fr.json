@@ -1,0 +1,177 @@
+{
+  "nav": {
+    "language": "Langue"
+  },
+  "hero": {
+    "label": "Portfolio",
+    "name": "Yacine Benakmoume",
+    "title": "Ingénieur Full Stack Senior & Tech Lead",
+    "availability": "Disponible · Freelance Remote International",
+    "description": "Ingénieur Full Stack Senior avec 6+ ans d'expérience sur des systèmes critiques en production à l'échelle nationale — orchestration télécom, SaaS santé, finance industrielle. Expert Java / Spring Boot & Angular, architecte microservices et cloud-native, chercheur en sécurité offensive récompensé sur BugBounty.ch.",
+    "ctaContact": "Me contacter",
+    "ctaLinkedIn": "LinkedIn",
+    "ctaGitHub": "GitHub",
+    "scrollHint": "Défiler pour découvrir ↓"
+  },
+  "projects": {
+    "label": "Réalisations",
+    "title": "Projets marquants",
+    "items": {
+      "p1": {
+        "label": "Orange Télécommunication",
+        "title": "Orange Télécommunication",
+        "h3": "Orchestrateur réseau multi-vendeurs",
+        "desc": "Plateforme nationale de gestion télécom orchestrant 40 000+ équipements actifs sur l'infrastructure Orange France. Abstraction unifiée de 10+ fabricants via SNMP, SSH, SOAP et REST."
+      },
+      "p2": {
+        "label": "ENVF",
+        "title": "ENVF",
+        "h3": "SaaS Vétérinaire National",
+        "desc": "SaaS microservices déployé dans les 4 Écoles Nationales Vétérinaires de France. Moteur de facturation, prescription numérique, dossier patient, paiements en ligne — infrastructure Kubernetes avec MEP zéro downtime."
+      },
+      "p3": {
+        "label": "Michelin",
+        "title": "Michelin",
+        "h3": "Plateforme financière stratégique",
+        "desc": "Réécriture complète d'un système financier VBA/Oracle legacy vers une stack moderne Angular + Spring Boot + PostgreSQL. Pipelines Kafka, authentification LDAP entreprise, observabilité ELK — livré à 600+ utilisateurs quotidiens."
+      },
+      "p4": {
+        "label": "TikTok Engine",
+        "title": "TikTok Engine",
+        "h3": "Pipeline d'automatisation de contenu court",
+        "desc": "Moteur auto-hébergé qui génère, rend et publie du contenu TikTok en continu. Rendu Python + FFmpeg, sous-titres Whisper, scraping de tendances, file avec retry, publication planifiée via l'API TikTok officielle."
+      },
+      "p5": {
+        "label": "Agentic Lab",
+        "title": "Agentic Lab",
+        "h3": "Agents LLM & pipelines RAG",
+        "desc": "Plateforme d'agents LLM multi-étapes avec mémoire persistante et recherche ancrée. Intégrations Claude / GPT, orchestration n8n, RAG vectoriel, et LLMs locaux auto-hébergés pour données sensibles."
+      }
+    }
+  },
+  "experience": {
+    "label": "Parcours",
+    "title": "Expérience professionnelle",
+    "experienceWord": "Expérience",
+    "items": {
+      "consort": {
+        "date": "Jan 2024 — Aujourd'hui",
+        "title": "Ingénieur Full Stack Senior — Tech Lead",
+        "company": "Consort Group · Client Orange France",
+        "role": "Tech Lead",
+        "org": "Orange France",
+        "year": "2024",
+        "details": [
+          "Conception d'une bibliothèque d'abstraction multi-vendeurs unifiant 10+ fabricants via protocoles hétérogènes : SNMP v1/v2c/v3, SSH, SOAP/XML, REST/HTTP",
+          "Architecture de la plateforme d'orchestration centralisée : synchronisation batch intelligente, détection d'anomalies, auto-remédiation et monitoring de disponibilité à l'échelle nationale",
+          "Développement d'un reverse-proxy sécurisé pour l'administration distante des consoles télécom — zéro exposition réseau publique",
+          "Implémentation d'un module IoT pour actions intelligentes sur sites techniques : contrôle thermique (HVAC), gestion électrique — EtherCAT + MQTT + IEC 61131-3 sur automates industriels",
+          "Lead d'une équipe de 4 ingénieurs avec stratégie de tests complète : unitaires, mutation, end-to-end Playwright"
+        ]
+      },
+      "sqli": {
+        "date": "Août 2022 — Déc. 2023",
+        "title": "Développeur Full Stack Senior",
+        "company": "SQLI · Client ENVF",
+        "role": "Senior Developer",
+        "org": "ENV France",
+        "year": "2022",
+        "details": [
+          "Architecte et développeur principal d'une plateforme SaaS nationale déployée dans les 4 Écoles Nationales Vétérinaires de France",
+          "Conception complète de l'architecture microservices : 8 services métier indépendants avec Spring Cloud Gateway, 3 frontends Angular segmentés par rôle",
+          "Moteur de facturation (TVA, remises, avoirs), prescription numérique conforme au droit vétérinaire français, dossier patient complet",
+          "Infrastructure Kubernetes complète sur OVH : ingress TLS, HPA, GitLab CI/CD avec déploiements zéro downtime — ownership infra total"
+        ]
+      },
+      "capgemini": {
+        "date": "Sept. 2020 — Août 2022",
+        "title": "Ingénieur Full Stack — Client Michelin",
+        "company": "Capgemini · Client Michelin",
+        "role": "Full Stack Dev",
+        "org": "Michelin",
+        "year": "2020",
+        "details": [
+          "Projet IGX — refonte complète d'un système de gestion financière stratégique : migration VBA/Oracle vers une stack moderne Angular + Spring Boot + PostgreSQL",
+          "Mission solo : pipeline d'intégration événementielle Kafka — consumer haute disponibilité, gestion d'offsets, dead-letter queues, alerting SMTP multi-niveaux",
+          "Conception des architectures applicative et base de données de bout en bout ; développement de jobs Talend pour l'extraction de données financières cross-systèmes",
+          "Livré dans les délais et adopté par 600+ utilisateurs réguliers avec retours très positifs"
+        ]
+      }
+    }
+  },
+  "skills": {
+    "label": "Compétences",
+    "title": "Stack technique",
+    "categories": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "devops": "DevOps & Cloud",
+      "data": "Data & Streaming",
+      "monitoring": "Monitoring",
+      "security": "Cybersécurité",
+      "ai": "IA & LLM",
+      "iot": "IoT & Protocoles",
+      "tools": "Outils & Workflow"
+    }
+  },
+  "security": {
+    "tag": "Recherche",
+    "heading": "Recherche en sécurité",
+    "title": "BugBounty.ch — Chercheur indépendant",
+    "description": "Deux vulnérabilités critiques confirmées (CVSS 9.0+) sur des systèmes e-banking suisses en production — contournement d'authentification et exposition de données clients sensibles, avec impact estimé sur plusieurs dizaines de milliers de comptes. Périmètre soumis à réglementation FINMA.",
+    "stats": {
+      "interventions": "Interventions",
+      "rewarded": "Récompensées",
+      "earnings": "CHF gagnés",
+      "critical": "Critiques (CVSS 9+)"
+    },
+    "cve": {
+      "label": "CVE publique",
+      "id": "CVE-2020-14321",
+      "title": "Moodle — Escalade de privilèges",
+      "description": "Découverte et divulgation responsable d'une faille d'escalade de privilèges dans le LMS Moodle. Corrigée upstream et assignée CVE-2020-14321.",
+      "linkText": "Lire l'avis"
+    }
+  },
+  "about": {
+    "badge": "À propos · Télécharger le CV",
+    "title": "Yacine Benakmoume — Ingénieur Full Stack Senior",
+    "intro": "Ingénieur full-stack principal combinant l'expertise Java / Spring et la finesse Angular & React. Livre des systèmes en production à l'échelle nationale et traque les vulnérabilités à côté.",
+    "highlights": {
+      "focus": { "title": "Focus", "desc": "Leadership technique, microservices, cloud-native, et intégration IA / LLM pour les équipes produit qui livrent." },
+      "recent": { "title": "Dernier livrable", "desc": "Plateforme d'orchestration télécom multi-vendeurs pour Orange France — 40 000+ équipements, IoT industriel EtherCAT + MQTT." },
+      "availability": { "title": "Disponibilité", "desc": "Ouvert aux missions freelance remote à l'international — fuseaux EU & US, engagements courts et longs." }
+    },
+    "cta": "Télécharger mon CV",
+    "cvHref": "/cv.pdf",
+    "profileTitle": "Yacine Benakmoume",
+    "profileRole": "Full Stack Senior · Tech Lead · Chercheur Sécurité",
+    "profileTagline": "Collaboration avec des équipes qui cherchent du solide et une livraison propre, pas des slides.",
+    "socials": {
+      "linkedin": { "label": "LinkedIn", "handle": "yacine-benakmoume" },
+      "github":   { "label": "GitHub",   "handle": "ElphenomenoCoding" },
+      "email":    { "label": "Email",    "handle": "yac.benakmoume@gmail.com" },
+      "bugbounty":{ "label": "BugBounty.ch", "handle": "Chercheur reconnu" }
+    }
+  },
+  "contact": {
+    "title": "Prêt à collaborer ?",
+    "subtitle": "Discutons de votre prochain projet. Je suis disponible pour des missions freelance en remote dans le monde entier.",
+    "infoEmailLabel": "Email",
+    "infoPhoneLabel": "Téléphone",
+    "infoLocationLabel": "Localisation",
+    "infoLocationValue": "Toulouse, France",
+    "infoSocialsLabel": "Réseaux",
+    "formName": "Nom complet",
+    "formNamePh": "Votre nom",
+    "formEmail": "Email",
+    "formEmailPh": "votre@email.com",
+    "formSubject": "Sujet",
+    "formSubjectPh": "Objet de votre message",
+    "formMessage": "Message",
+    "formMessagePh": "Parlez-moi de votre projet...",
+    "formSubmit": "Envoyer le message",
+    "curtainLeft": "LETS",
+    "curtainRight": "WORK"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "nav": {
+    "language": "Language"
+  },
+  "hero": {
+    "label": "Portfolio",
+    "name": "Yacine Benakmoume",
+    "title": "Senior Full Stack Engineer & Tech Lead",
+    "availability": "Available · Remote Freelance Worldwide",
+    "description": "Senior Full Stack Engineer with 6+ years building production systems at national scale — telecom orchestration, healthcare SaaS, industrial finance. Expert in Java / Spring Boot & Angular, microservices architect, cloud-native engineer, and awarded offensive security researcher on BugBounty.ch.",
+    "ctaContact": "Get in touch",
+    "ctaLinkedIn": "LinkedIn",
+    "ctaGitHub": "GitHub",
+    "scrollHint": "Scroll to explore ↓"
+  },
+  "projects": {
+    "label": "Work",
+    "title": "Featured projects",
+    "items": {
+      "p1": {
+        "label": "Orange Telecommunication",
+        "title": "Orange Telecommunication",
+        "h3": "Multi-Vendor Network Orchestrator",
+        "desc": "National-scale telecom management platform orchestrating 40,000+ active devices across Orange France. Unified abstraction over 10+ hardware vendors via SNMP, SSH, SOAP and REST protocols."
+      },
+      "p2": {
+        "label": "ENVF",
+        "title": "ENVF",
+        "h3": "National Veterinary SaaS",
+        "desc": "Microservices SaaS deployed across the 4 French National Veterinary Schools. Billing engine, digital prescriptions, patient records, online payments — full Kubernetes infrastructure with zero-downtime deploys."
+      },
+      "p3": {
+        "label": "Michelin",
+        "title": "Michelin",
+        "h3": "Strategic Financial Platform",
+        "desc": "Full rewrite of a legacy VBA/Oracle financial system to modern Angular + Spring Boot + PostgreSQL. Kafka event pipelines, LDAP enterprise auth, ELK observability — shipped to 600+ daily users."
+      },
+      "p4": {
+        "label": "TikTok Engine",
+        "title": "TikTok Engine",
+        "h3": "Short-form content automation pipeline",
+        "desc": "Self-hosted engine that generates, renders and publishes TikTok content on a schedule. Python + FFmpeg rendering, Whisper captions, trend scraping, queue + retry, scheduled posting via official TikTok API."
+      },
+      "p5": {
+        "label": "Agentic Lab",
+        "title": "Agentic Lab",
+        "h3": "LLM agents & RAG pipelines",
+        "desc": "Playground for multi-step LLM agents with persistent memory and grounded retrieval. Claude / GPT integrations, n8n orchestration, vector-store RAG, and self-hosted local LLMs for private-data workloads."
+      }
+    }
+  },
+  "experience": {
+    "label": "Journey",
+    "title": "Professional experience",
+    "experienceWord": "Experience",
+    "items": {
+      "consort": {
+        "date": "Jan 2024 — Present",
+        "title": "Senior Full Stack Engineer — Tech Lead",
+        "company": "Consort Group · Client Orange France",
+        "role": "Tech Lead",
+        "org": "Orange France",
+        "year": "2024",
+        "details": [
+          "Designed a multi-vendor abstraction library unifying 10+ hardware manufacturers via heterogeneous protocols: SNMP v1/v2c/v3, SSH, SOAP/XML, REST/HTTP",
+          "Architected the centralized orchestration platform: intelligent batch synchronization, anomaly detection, auto-remediation, and reachability monitoring at national scale",
+          "Built a secure reverse-proxy for remote administration of telecom equipment consoles — zero direct public network exposure",
+          "Implemented an IoT module for remote smart actions on technical sites: thermal (HVAC) and power control — EtherCAT + MQTT + IEC 61131-3 on industrial PLCs",
+          "Led a team of 4 engineers with a full test strategy: unit, mutation testing, end-to-end Playwright"
+        ]
+      },
+      "sqli": {
+        "date": "Aug 2022 — Dec 2023",
+        "title": "Senior Full Stack Developer",
+        "company": "SQLI · Client ENVF",
+        "role": "Senior Developer",
+        "org": "ENV France",
+        "year": "2022",
+        "details": [
+          "Architect and lead developer of a national SaaS platform deployed across the 4 French National Veterinary Schools",
+          "Designed the full microservices architecture: 8 independent business services with Spring Cloud Gateway, 3 role-segmented Angular frontends",
+          "Built the billing engine (VAT, discounts, credit notes), digital prescription system compliant with French veterinary law, and the full patient record",
+          "Full Kubernetes infrastructure on OVH: TLS ingress, HPA, GitLab CI/CD with zero-downtime deployments — full infra ownership"
+        ]
+      },
+      "capgemini": {
+        "date": "Sep 2020 — Aug 2022",
+        "title": "Full Stack Engineer — Client Michelin",
+        "company": "Capgemini · Client Michelin",
+        "role": "Full Stack Dev",
+        "org": "Michelin",
+        "year": "2020",
+        "details": [
+          "Project IGX — full rewrite of a strategic financial management system, migrating legacy VBA/Oracle to a modern Angular + Spring Boot + PostgreSQL stack",
+          "Solo mission: Kafka event integration pipeline — high-availability consumer on critical topics, offset management, dead-letter queues, multi-level SMTP alerting",
+          "Designed both application and database architectures end-to-end; developed Talend ETL jobs for cross-system financial data",
+          "Shipped on time and adopted by 600+ regular users with strong positive feedback"
+        ]
+      }
+    }
+  },
+  "skills": {
+    "label": "Skills",
+    "title": "Technical stack",
+    "categories": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "devops": "DevOps & Cloud",
+      "data": "Data & Streaming",
+      "monitoring": "Monitoring",
+      "security": "Cybersecurity",
+      "ai": "AI & LLM",
+      "iot": "IoT & Protocols",
+      "tools": "Tools & Workflow"
+    }
+  },
+  "security": {
+    "tag": "Research",
+    "heading": "Security research",
+    "title": "BugBounty.ch — Independent Researcher",
+    "description": "Two critical vulnerabilities confirmed (CVSS 9.0+) on Swiss e-banking platforms in production — authentication bypass and sensitive customer-data exposure, with estimated impact on tens of thousands of accounts. Scope regulated by FINMA.",
+    "stats": {
+      "interventions": "Interventions",
+      "rewarded": "Rewarded",
+      "earnings": "CHF in rewards",
+      "critical": "Critical (CVSS 9+)"
+    },
+    "cve": {
+      "label": "Public CVE",
+      "id": "CVE-2020-14321",
+      "title": "Moodle — Privilege escalation",
+      "description": "Discovered and responsibly disclosed a privilege-escalation vulnerability in the Moodle LMS. Patched upstream and assigned CVE-2020-14321.",
+      "linkText": "Read the advisory"
+    }
+  },
+  "about": {
+    "badge": "About · Download CV",
+    "title": "Yacine Benakmoume — Senior Full Stack Engineer",
+    "intro": "Principal full-stack engineer pairing Java / Spring depth with Angular & React finesse. Ships production systems at national scale and hunts vulnerabilities on the side.",
+    "highlights": {
+      "focus": { "title": "Focus", "desc": "Tech leadership, microservices, cloud-native ops, and AI / LLM integration for product teams that ship." },
+      "recent": { "title": "Latest shipping", "desc": "Multi-vendor telecom orchestrator for Orange France — 40,000+ devices, industrial IoT over EtherCAT + MQTT." },
+      "availability": { "title": "Availability", "desc": "Open to remote freelance missions worldwide — EU & US time zones, short and long engagements." }
+    },
+    "cta": "Download my CV",
+    "cvHref": "/cv.pdf",
+    "profileTitle": "Yacine Benakmoume",
+    "profileRole": "Senior Full Stack · Tech Lead · Security Researcher",
+    "profileTagline": "Partnering with teams who need battle-tested engineering and thoughtful delivery, not slides.",
+    "socials": {
+      "linkedin": { "label": "LinkedIn", "handle": "yacine-benakmoume" },
+      "github":   { "label": "GitHub",   "handle": "ElphenomenoCoding" },
+      "email":    { "label": "Email",    "handle": "yac.benakmoume@gmail.com" },
+      "bugbounty":{ "label": "BugBounty.ch", "handle": "Recognized researcher" }
+    }
+  },
+  "contact": {
+    "title": "Let's build something together",
+    "subtitle": "Let's talk about your next project. I'm available for remote freelance missions worldwide.",
+    "infoEmailLabel": "Email",
+    "infoPhoneLabel": "Phone",
+    "infoLocationLabel": "Location",
+    "infoLocationValue": "Toulouse, France",
+    "infoSocialsLabel": "Socials",
+    "formName": "Full name",
+    "formNamePh": "Your name",
+    "formEmail": "Email",
+    "formEmailPh": "you@email.com",
+    "formSubject": "Subject",
+    "formSubjectPh": "What's this about?",
+    "formMessage": "Message",
+    "formMessagePh": "Tell me about your project...",
+    "formSubmit": "Send message",
+    "curtainLeft": "LET'S",
+    "curtainRight": "WORK"
+  }
+}
