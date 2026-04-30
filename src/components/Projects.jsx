@@ -16,6 +16,7 @@ const projectMeta = [
     key: 'p2',
     num: '02',
     tags: ['Spring Cloud', 'Kubernetes', 'WebSocket', 'OVH'],
+    img: '/logos/envf.jpg',
     brand: '#0E7C66',
     tint: 'rgba(14, 124, 102, 0.32)',
     accent: 'rgba(14, 124, 102, 0.9)',
@@ -24,7 +25,7 @@ const projectMeta = [
     key: 'p3',
     num: '03',
     tags: ['Kafka', 'PostgreSQL', 'Talend', 'ELK'],
-    logo: '/logos/michelin.svg',
+    img: '/logos/michelin.jpg',
     brand: '#27509B',
     tint: 'rgba(39, 80, 155, 0.32)',
     accent: 'rgba(39, 80, 155, 0.9)',
@@ -33,7 +34,7 @@ const projectMeta = [
     key: 'p4',
     num: '04',
     tags: ['Python', 'FFmpeg', 'Whisper', 'TikTok API'],
-    logo: '/logos/tiktok.svg',
+    img: '/logos/tiktok-engine.jpg',
     brand: '#000000',
     tint: 'rgba(255, 0, 80, 0.28)',
     accent: 'rgba(37, 244, 238, 0.9)',
@@ -42,6 +43,7 @@ const projectMeta = [
     key: 'p5',
     num: '05',
     tags: ['Claude API', 'RAG', 'n8n', 'Python'],
+    img: '/logos/agentic.jpg',
     brand: '#4F46E5',
     tint: 'rgba(79, 70, 229, 0.32)',
     accent: 'rgba(79, 70, 229, 0.9)',
@@ -51,6 +53,9 @@ const projectMeta = [
 function bgFor(p) {
   if (p.logo) {
     return `linear-gradient(135deg, ${p.tint} 0%, ${p.brand}26 40%, rgba(10,10,11,0.94) 100%), url("${p.logo}") center/45% no-repeat, ${p.brand}`
+  }
+  if (p.img) {
+    return `linear-gradient(135deg, ${p.tint} 0%, rgba(10,10,11,0.2) 40%, rgba(10,10,11,0.95) 100%), url("${p.img}") center/cover no-repeat`
   }
   return `radial-gradient(circle at 30% 30%, ${p.tint} 0%, transparent 60%), linear-gradient(135deg, ${p.brand}40 0%, rgba(10,10,11,0.4) 50%, rgba(10,10,11,0.95) 100%)`
 }
