@@ -7,7 +7,7 @@
     "name": "Yacine Benakmoume",
     "title": "Ingénieur Full Stack Senior & Tech Lead",
     "availability": "Disponible · Freelance Remote International",
-    "description": "Ingénieur Full Stack Senior avec 6+ ans d'expérience sur des systèmes critiques en production à l'échelle nationale — orchestration télécom, SaaS santé, finance industrielle. Expert Java / Spring Boot & Angular, architecte microservices et cloud-native, chercheur en sécurité offensive récompensé sur BugBounty.ch.",
+    "description": "Ingénieur Full Stack Senior avec 8+ ans d'expérience sur des systèmes critiques en production à l'échelle nationale — orchestration télécom, SaaS santé, finance industrielle. Expert Java / Spring Boot & Angular, architecte microservices et cloud-native, chercheur en sécurité offensive récompensé sur BugBounty.ch.",
     "ctaContact": "Me contacter",
     "ctaLinkedIn": "LinkedIn",
     "ctaGitHub": "GitHub",
@@ -83,18 +83,32 @@
           "Infrastructure Kubernetes complète sur OVH : ingress TLS, HPA, GitLab CI/CD avec déploiements zéro downtime — ownership infra total"
         ]
       },
-      "capgemini": {
+      "michelin": {
         "date": "Sept. 2020 — Août 2022",
-        "title": "Ingénieur Full Stack — Client Michelin",
-        "company": "Capgemini · Client Michelin",
+        "title": "Ingénieur Full Stack",
+        "company": "Michelin · Clermont-Ferrand",
         "role": "Full Stack Dev",
         "org": "Michelin",
         "year": "2020",
         "details": [
-          "Projet IGX — refonte complète d'un système de gestion financière stratégique : migration VBA/Oracle vers une stack moderne Angular + Spring Boot + PostgreSQL",
-          "Mission solo : pipeline d'intégration événementielle Kafka — consumer haute disponibilité, gestion d'offsets, dead-letter queues, alerting SMTP multi-niveaux",
-          "Conception des architectures applicative et base de données de bout en bout ; développement de jobs Talend pour l'extraction de données financières cross-systèmes",
+          "Projet IGX — refonte complète d'un système de gestion financière stratégique : migration d'une stack legacy VBA/Oracle vers une plateforme moderne Angular + Spring Boot + PostgreSQL au sein d'une équipe internationale de 15 développeurs",
+          "Mise en production d'un pipeline événementiel Kafka haute disponibilité sur deux topics critiques (commandes / factures) — gestion d'offsets, dead-letter queues, alerting SMTP multi-niveaux et observabilité de bout en bout via Prometheus + ELK",
+          "Conception et intégration de jobs ETL Talend pour l'extraction et la transformation cross-systèmes des données financières",
           "Livré dans les délais et adopté par 600+ utilisateurs réguliers avec retours très positifs"
+        ]
+      },
+      "capgemini": {
+        "date": "Sept. 2018 — Sept. 2020",
+        "title": "Ingénieur Full Stack — Alternance",
+        "company": "Capgemini · Client Michelin · Besançon",
+        "role": "Full Stack Apprenti",
+        "org": "Capgemini",
+        "year": "2018",
+        "details": [
+          "Intégration d'une équipe plateforme entreprise, contribution full-stack à des outils internes utilisés sur l'ensemble des opérations industrielles Michelin",
+          "Implémentation de l'authentification, gestion fine des rôles et permissions",
+          "Développement de modules de reporting et fonctionnalités d'export en masse sur stack Spring Boot / Angular / Oracle",
+          "Pipelines GitLab CI/CD et déploiements automatisés ; en parallèle Master Ingénierie Logicielle & Systèmes (Université Marie et Louis Pasteur)"
         ]
       }
     }
@@ -143,7 +157,7 @@
       "availability": { "title": "Disponibilité", "desc": "Ouvert aux missions freelance remote à l'international — fuseaux EU & US, engagements courts et longs." }
     },
     "cta": "Télécharger mon CV",
-    "cvHref": "/cv.pdf",
+    "cvHref": "/cv-fr.pdf",
     "profileTitle": "Yacine Benakmoume",
     "profileRole": "Full Stack Senior · Tech Lead · Chercheur Sécurité",
     "profileTagline": "Collaboration avec des équipes qui cherchent du solide et une livraison propre, pas des slides.",

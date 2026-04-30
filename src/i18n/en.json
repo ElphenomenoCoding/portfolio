@@ -7,7 +7,7 @@
     "name": "Yacine Benakmoume",
     "title": "Senior Full Stack Engineer & Tech Lead",
     "availability": "Available · Remote Freelance Worldwide",
-    "description": "Senior Full Stack Engineer with 6+ years building production systems at national scale — telecom orchestration, healthcare SaaS, industrial finance. Expert in Java / Spring Boot & Angular, microservices architect, cloud-native engineer, and awarded offensive security researcher on BugBounty.ch.",
+    "description": "Senior Full Stack Engineer with 8+ years building production systems at national scale — telecom orchestration, healthcare SaaS, industrial finance. Expert in Java / Spring Boot & Angular, microservices architect, cloud-native engineer, and awarded offensive security researcher on BugBounty.ch.",
     "ctaContact": "Get in touch",
     "ctaLinkedIn": "LinkedIn",
     "ctaGitHub": "GitHub",
@@ -83,18 +83,32 @@
           "Full Kubernetes infrastructure on OVH: TLS ingress, HPA, GitLab CI/CD with zero-downtime deployments — full infra ownership"
         ]
       },
-      "capgemini": {
+      "michelin": {
         "date": "Sep 2020 — Aug 2022",
-        "title": "Full Stack Engineer — Client Michelin",
-        "company": "Capgemini · Client Michelin",
+        "title": "Full Stack Engineer",
+        "company": "Michelin · Clermont-Ferrand",
         "role": "Full Stack Dev",
         "org": "Michelin",
         "year": "2020",
         "details": [
-          "Project IGX — full rewrite of a strategic financial management system, migrating legacy VBA/Oracle to a modern Angular + Spring Boot + PostgreSQL stack",
-          "Solo mission: Kafka event integration pipeline — high-availability consumer on critical topics, offset management, dead-letter queues, multi-level SMTP alerting",
-          "Designed both application and database architectures end-to-end; developed Talend ETL jobs for cross-system financial data",
+          "Project IGX — full rewrite of a strategic financial-management system, migrating a legacy VBA/Oracle stack to a modern Angular + Spring Boot + PostgreSQL platform within an international team of 15 developers",
+          "Shipped a high-availability Kafka event pipeline on two critical topics (orders / invoices) — offset management, dead-letter queues, multi-tier SMTP alerting and end-to-end observability via Prometheus + ELK",
+          "Designed and integrated Talend ETL jobs for cross-system extraction and transformation of financial data",
           "Shipped on time and adopted by 600+ regular users with strong positive feedback"
+        ]
+      },
+      "capgemini": {
+        "date": "Sep 2018 — Sep 2020",
+        "title": "Full Stack Engineer — Apprenticeship",
+        "company": "Capgemini · Client Michelin · Besançon",
+        "role": "Full Stack Apprentice",
+        "org": "Capgemini",
+        "year": "2018",
+        "details": [
+          "Joined an enterprise platform team, contributing full-stack to internal tools used across all of Michelin's industrial operations",
+          "Implemented authentication and fine-grained role/permission management",
+          "Built reporting modules and bulk-export features on a Spring Boot / Angular / Oracle stack",
+          "GitLab CI/CD pipelines and automated deployments; in parallel, Master's in Software Engineering & Systems (Université Marie et Louis Pasteur)"
         ]
       }
     }
@@ -143,7 +157,7 @@
       "availability": { "title": "Availability", "desc": "Open to remote freelance missions worldwide — EU & US time zones, short and long engagements." }
     },
     "cta": "Download my CV",
-    "cvHref": "/cv.pdf",
+    "cvHref": "/cv-en.pdf",
     "profileTitle": "Yacine Benakmoume",
     "profileRole": "Senior Full Stack · Tech Lead · Security Researcher",
     "profileTagline": "Partnering with teams who need battle-tested engineering and thoughtful delivery, not slides.",

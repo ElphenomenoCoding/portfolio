@@ -2,8 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
 import { useT } from '../i18n/I18nContext'
 
-const keys = ['consort', 'sqli', 'capgemini']
-const nums = ['01', '02', '03']
+const keys = ['consort', 'sqli', 'michelin', 'capgemini']
+const nums = ['01', '02', '03', '04']
 
 export default function Experience() {
   const cardsRef = useRef([])
