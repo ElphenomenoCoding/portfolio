@@ -5,7 +5,7 @@
   "hero": {
     "label": "Portfolio",
     "name": "Yacine Benakmoume",
-    "title": "Senior Full Stack Engineer & Tech Lead",
+    "title": "Senior Full Stack Engineer",
     "availability": "Available · Remote Freelance Worldwide",
     "description": "Senior Full Stack Engineer with 8+ years building production systems at national scale — telecom orchestration, healthcare SaaS, industrial finance. Expert in Java / Spring Boot & Angular, microservices architect, cloud-native engineer, and awarded offensive security researcher on BugBounty.ch.",
     "ctaContact": "Get in touch",
@@ -56,9 +56,9 @@
     "items": {
       "consort": {
         "date": "Jan 2024 — Present",
-        "title": "Senior Full Stack Engineer — Tech Lead",
+        "title": "Senior Full Stack Engineer",
         "company": "Consort Group · Client Orange France",
-        "role": "Tech Lead",
+        "role": "Senior Engineer",
         "org": "Orange France",
         "year": "2024",
         "details": [
@@ -152,14 +152,14 @@
     "title": "Yacine Benakmoume — Senior Full Stack Engineer",
     "intro": "Principal full-stack engineer pairing Java / Spring depth with Angular & React finesse. Ships production systems at national scale and hunts vulnerabilities on the side.",
     "highlights": {
-      "focus": { "title": "Focus", "desc": "Tech leadership, microservices, cloud-native ops, and AI / LLM integration for product teams that ship." },
+      "focus": { "title": "Focus", "desc": "Microservices, cloud-native ops, and AI / LLM integration for product teams that ship." },
       "recent": { "title": "Latest shipping", "desc": "Multi-vendor telecom orchestrator for Orange France — 40,000+ devices, industrial IoT over EtherCAT + MQTT." },
       "availability": { "title": "Availability", "desc": "Open to remote freelance missions worldwide — EU & US time zones, short and long engagements." }
     },
     "cta": "Download my CV",
     "cvHref": "/cv-en.pdf",
     "profileTitle": "Yacine Benakmoume",
-    "profileRole": "Senior Full Stack · Tech Lead · Security Researcher",
+    "profileRole": "Senior Full Stack · Security Researcher",
     "profileTagline": "Partnering with teams who need battle-tested engineering and thoughtful delivery, not slides.",
     "socials": {
       "linkedin": { "label": "LinkedIn", "handle": "yacine-benakmoume" },

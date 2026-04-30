@@ -5,7 +5,7 @@
   "hero": {
     "label": "Portfolio",
     "name": "Yacine Benakmoume",
-    "title": "Ingénieur Full Stack Senior & Tech Lead",
+    "title": "Ingénieur Full Stack Senior",
     "availability": "Disponible · Freelance Remote International",
     "description": "Ingénieur Full Stack Senior avec 8+ ans d'expérience sur des systèmes critiques en production à l'échelle nationale — orchestration télécom, SaaS santé, finance industrielle. Expert Java / Spring Boot & Angular, architecte microservices et cloud-native, chercheur en sécurité offensive récompensé sur BugBounty.ch.",
     "ctaContact": "Me contacter",
@@ -56,9 +56,9 @@
     "items": {
       "consort": {
         "date": "Jan 2024 — Aujourd'hui",
-        "title": "Ingénieur Full Stack Senior — Tech Lead",
+        "title": "Ingénieur Full Stack Senior",
         "company": "Consort Group · Client Orange France",
-        "role": "Tech Lead",
+        "role": "Senior Engineer",
         "org": "Orange France",
         "year": "2024",
         "details": [
@@ -159,7 +159,7 @@
     "cta": "Télécharger mon CV",
     "cvHref": "/cv-fr.pdf",
     "profileTitle": "Yacine Benakmoume",
-    "profileRole": "Full Stack Senior · Tech Lead · Chercheur Sécurité",
+    "profileRole": "Full Stack Senior · Chercheur Sécurité",
     "profileTagline": "Collaboration avec des équipes qui cherchent du solide et une livraison propre, pas des slides.",
     "socials": {
       "linkedin": { "label": "LinkedIn", "handle": "yacine-benakmoume" },
